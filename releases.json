@@ -5,7 +5,7 @@
     "kind": "source",
     "sourcePath": "plugins/text-styling",
     "artifact": {
-      "url": "https://github.com/mbianchidev/denote/releases/download/v0.11.0/denote.text-styling-0.1.0.tgz",
+      "url": "https://github.com/denote-io/denote/releases/download/v0.11.0/denote.text-styling-0.1.0.tgz",
       "sha256": "b42ef8cec0d3d0096c994e87c2aa79f0130371e472d4708262184ebbc88ad12c",
       "sizeBytes": 68463
     }
@@ -16,7 +16,7 @@
     "kind": "source",
     "sourcePath": "plugins/text-styling",
     "artifact": {
-      "url": "https://github.com/mbianchidev/denote/releases/download/v1.0.0-rc.1/denote.text-styling-0.1.1.tgz",
+      "url": "https://github.com/denote-io/denote/releases/download/v1.0.0-rc.1/denote.text-styling-0.1.1.tgz",
       "sha256": "8cbe4309dbda60e3475341ea5ce0fe45a3865b2b0bc16d25b9a9c2290171f652",
       "sizeBytes": 68578
     }

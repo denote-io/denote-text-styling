@@ -6,10 +6,10 @@
   "description": "Apply portable named highlights and text colors, and find highlighted excerpts.",
   "publisher": {
     "name": "Denote",
-    "url": "https://github.com/mbianchidev/denote"
+    "url": "https://github.com/denote-io/denote"
   },
   "license": "MIT",
-  "repository": "https://github.com/mbianchidev/denote",
+  "repository": "https://github.com/denote-io/denote-text-styling",
   "icon": "icon.svg",
   "category": "editor-writing",
   "compatibility": {
